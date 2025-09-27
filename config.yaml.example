@@ -1,0 +1,26 @@
+# Ejemplo de archivo de configuración para NavAgent
+# Puedes copiar este archivo a 'config.yaml' y modificar los valores.
+
+# --- Configuración para el comando 'collect' ---
+collect:
+  # Directorio por defecto donde se guardarán los informes (ej. 'data', '/tmp/nav_agent')
+  output_dir: data
+  # Formato por defecto del informe ('json' o 'md')
+  format: json
+
+# --- Configuración específica para cada colector ---
+collectors:
+  youtube:
+    # URL del canal de YouTube a usar si no se especifica en la línea de comandos
+    # channel_url: "https://www.youtube.com/@midulive/videos"
+
+# --- Configuración para el comando 'execute' ---
+execute:
+  # Segundos de espera por defecto antes de que un actor inicie su ejecución
+  delay: 5
+
+# --- Configuración específica para cada actor ---
+actors:
+  gui_autofill:
+    # Límite de items a procesar si no se especifica en la línea de comandos
+    limit: 10
